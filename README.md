@@ -28,6 +28,7 @@ Chaque lab suit la même structure : contexte, environnement, démarche, command
 | 13 | [Suivre le chemin d'un paquet : tracert, nslookup et fichier hosts](13-tracert-nslookup-hosts/) | Réseau · TTL · DNS · fichier hosts · tracert, nslookup | 07/12/2026 |
 | 14 | [NAT et redirection de ports : ouvrir un accès à une VM](14-nat-redirection-ports/) | Réseau · NAT / PAT · RDP · Test-NetConnection | 10/12/2026 |
 | 15 | [Ports et connexions TCP : remonter d'une connexion au processus](15-ports-connexions-tcp/) | Couche transport · netstat, tasklist · scénario SOC | 15/12/2026 |
+| 16 | [Comptes, droits et logiciels : administrer un poste au moindre privilège](16-comptes-droits-logiciels/) | Windows · UAC · permissions NTFS · icacls, winget | 17 et 18/12/2026 |
 
 ## Autres projets
 
