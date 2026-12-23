@@ -26,6 +26,8 @@ Chaque lab suit la même structure : contexte, environnement, démarche, command
 | 11 | [Pannes DNS et DHCP : lire les symptômes couche par couche](11-dns-dhcp-pannes/) | DNS · DHCP · APIPA · ipconfig, ping, nslookup | 24/11/2026 |
 | 12 | [Windows et Ubuntu côte à côte : processus, mémoire et système de fichiers](12-os-windows-vs-ubuntu/) | Système d'exploitation · RAM et swap · NTFS / ext4 · PowerShell, Bash | 26/11/2026 |
 | 13 | [Suivre le chemin d'un paquet : tracert, nslookup et fichier hosts](13-tracert-nslookup-hosts/) | Réseau · TTL · DNS · fichier hosts · tracert, nslookup | 07/12/2026 |
+| 14 | [NAT et redirection de ports : ouvrir un accès à une VM](14-nat-redirection-ports/) | Réseau · NAT / PAT · RDP · Test-NetConnection | 10/12/2026 |
+| 15 | [Ports et connexions TCP : remonter d'une connexion au processus](15-ports-connexions-tcp/) | Couche transport · netstat, tasklist · scénario SOC | 15/12/2026 |
 
 ## Autres projets
 
